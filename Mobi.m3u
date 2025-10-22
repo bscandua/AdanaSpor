@@ -1,0 +1,111 @@
+#EXTM3U x-tvg-url="https://www.open-epg.com/files/turkey4.xml"
+#EXTINF:-1 tvg-name="Tv8" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/tv8-canlihd.png",Tv8
+http://mobile.watchedtr.workers.dev/?ID=tv8720.m3u8
+#EXTINF:-1 tvg-name="TRT 1" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/trt1-canli-kesintisiz.png",TRT 1
+http://mobile.watchedtr.workers.dev/?ID=trt1720.m3u8
+#EXTINF:-1 tvg-name="Show Tv" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/showtv-canli.png",Show Tv
+http://mobile.watchedtr.workers.dev/?ID=showtv720.m3u8
+#EXTINF:-1 tvg-name="Now Tv" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/now-tv-canli.png",Now Tv
+http://mobile.watchedtr.workers.dev/?ID=foxtv720.m3u8
+#EXTINF:-1 tvg-name="ATV" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/atv-hd-izle-3.png",ATV
+http://mobile.watchedtr.workers.dev/?ID=atv720.m3u8
+#EXTINF:-1 tvg-name="Star Tv" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/star-tv-canli-yayin.png",Star Tv
+http://mobile.watchedtr.workers.dev/?ID=startv720.m3u8
+#EXTINF:-1 tvg-name="Kanal D" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/kanal-d-canlihd.png",Kanal D
+http://mobile.watchedtr.workers.dev/?ID=kanald720.m3u8
+#EXTINF:-1 tvg-name="Kanal 7" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/kanal-7.png",Kanal 7
+http://mobile.watchedtr.workers.dev/?ID=kanal7720.m3u8
+#EXTINF:-1 tvg-name="Beyaz Tv" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/beyaz-tv.png",Beyaz Tv
+http://mobile.watchedtr.workers.dev/?ID=beyaztv720.m3u8
+#EXTINF:-1 tvg-name="Tv8,5" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/tv8-5-canli.png",Tv8,5
+http://mobile.watchedtr.workers.dev/?ID=tv85.m3u8
+#EXTINF:-1 tvg-name="Teve2" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/teve2canli.png",Teve2
+http://mobile.watchedtr.workers.dev/?ID=teve2.m3u8
+#EXTINF:-1 tvg-name="A2 Tv" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/a2-canli-izle.png",A2 Tv
+http://mobile.watchedtr.workers.dev/?ID=a2tv.m3u8
+#EXTINF:-1 tvg-name="Euro D" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/euro-d.png",Euro D
+http://mobile.watchedtr.workers.dev/?ID=eurod.m3u8
+#EXTINF:-1 tvg-name="ATV Avrupa" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/atv-avrupa.png",ATV Avrupa
+http://mobile.watchedtr.workers.dev/?ID=atvavrupa.m3u8
+#EXTINF:-1 tvg-name="Euro Star" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/euro-star.png",Euro Star
+http://mobile.watchedtr.workers.dev/?ID=eurostar.m3u8
+#EXTINF:-1 tvg-name="Kanal 7 Avrupa" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/kanal-7-avrupa.png",Kanal 7 Avrupa
+http://mobile.watchedtr.workers.dev/?ID=kanal7avrupa.m3u8
+#EXTINF:-1 tvg-name="Show Türk" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/show-turk.png",Show Türk
+http://mobile.watchedtr.workers.dev/?ID=showturk.m3u8
+#EXTINF:-1 tvg-name="Show Max" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/show-max.png",Show Max
+http://mobile.watchedtr.workers.dev/?ID=showmax.m3u8
+#EXTINF:-1 tvg-name="TLC" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/tlc-tv.png",TLC
+http://mobile.watchedtr.workers.dev/?ID=tlctv.m3u8
+#EXTINF:-1 tvg-name="TGRT EU" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/tgrt-eu.png",TGRT EU
+http://mobile.watchedtr.workers.dev/?ID=tgrteu.m3u8
+#EXTINF:-1 tvg-name="Meltem Tv" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/meltem-tv.png",Meltem Tv
+http://mobile.watchedtr.workers.dev/?ID=meltemtv.m3u8
+#EXTINF:-1 tvg-name="360 Tv" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/sky-turk-360.png",360 Tv
+http://mobile.watchedtr.workers.dev/?ID=360tv.m3u8
+#EXTINF:-1 tvg-name="Tv8 İnt" group-title="Ulusal" tvg-logo="https://tv.canli.mobi/kanallar/tv8int-canli-hd.png",Tv8 İnt
+http://mobile.watchedtr.workers.dev/?ID=tv8int.m3u8
+#EXTINF:-1 tvg-name="TRT Haber" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/trt-haber.png",TRT Haber
+http://mobile.watchedtr.workers.dev/?ID=trthaber720.m3u8
+#EXTINF:-1 tvg-name="Habertürk" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/haberturk-canli.png",Habertürk
+http://mobile.watchedtr.workers.dev/?ID=haberturk720.m3u8
+#EXTINF:-1 tvg-name="A Haber" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/a-haber-1.png",A Haber
+http://mobile.watchedtr.workers.dev/?ID=ahaber720.m3u8
+#EXTINF:-1 tvg-name="NTV" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/ntv-canli.png",NTV
+http://mobile.watchedtr.workers.dev/?ID=ntv720.m3u8
+#EXTINF:-1 tvg-name="CNN Türk" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/cnnturk-canli-hd.png",CNN Türk
+http://mobile.watchedtr.workers.dev/?ID=cnnturk720.m3u8
+#EXTINF:-1 tvg-name="Haber Global" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/haber-global.png",Haber Global
+http://mobile.watchedtr.workers.dev/?ID=haberglobal720.m3u8
+#EXTINF:-1 tvg-name="Halk Tv" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/halk-tv.png",Halk Tv
+http://mobile.watchedtr.workers.dev/?ID=halktv720.m3u8
+#EXTINF:-1 tvg-name="Tele1" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/tele1.png",Tele1
+http://mobile.watchedtr.workers.dev/?ID=tele1.m3u8
+#EXTINF:-1 tvg-name="Sözcü Tv" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/sozcu-tv-canli.png",Sözcü Tv
+http://mobile.watchedtr.workers.dev/?ID=sozcutv.m3u8
+#EXTINF:-1 tvg-name="Ekotürk Tv" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/ekoturk-tv.png",Ekotürk Tv
+http://mobile.watchedtr.workers.dev/?ID=ekoturktv.m3u8
+#EXTINF:-1 tvg-name="TGRT Haber" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/tgrt-haber.png",TGRT Haber
+http://mobile.watchedtr.workers.dev/?ID=tgrthaber.m3u8
+#EXTINF:-1 tvg-name="Ülke Tv" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/ulke-tv.png",Ülke Tv
+http://mobile.watchedtr.workers.dev/?ID=ulketv.m3u8
+#EXTINF:-1 tvg-name="Tv100" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/tv-100.png",Tv100
+http://mobile.watchedtr.workers.dev/?ID=tv100.m3u8
+#EXTINF:-1 tvg-name="KRT Tv" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/krt-tv.png",KRT Tv
+http://mobile.watchedtr.workers.dev/?ID=krttv.m3u8
+#EXTINF:-1 tvg-name="Bengütürk Tv" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/benguturk-tv.png",Bengütürk Tv
+http://mobile.watchedtr.workers.dev/?ID=benguturktv.m3u8
+#EXTINF:-1 tvg-name="Bloomberg HT" group-title="Haber" tvg-logo="https://tv.canli.mobi/kanallar/bloomberg-ht.png",Bloomberg HT
+http://mobile.watchedtr.workers.dev/?ID=bloomberght.m3u8
+#EXTINF:-1 tvg-name="Minika GO" group-title="Çocuk" tvg-logo="https://tv.canli.mobi/kanallar/minika-go.png",Minika GO
+http://mobile.watchedtr.workers.dev/?ID=minikago.m3u8
+#EXTINF:-1 tvg-name="Minika Çocuk" group-title="Çocuk" tvg-logo="https://tv.canli.mobi/kanallar/minika-cocuk.png",Minika Çocuk
+http://mobile.watchedtr.workers.dev/?ID=minikacocuk.m3u8
+#EXTINF:-1 tvg-name="TRT Çocuk" group-title="Çocuk" tvg-logo="https://tv.canli.mobi/kanallar/trt-cocuk.png",TRT Çocuk
+http://mobile.watchedtr.workers.dev/?ID=trtcocuk.m3u8
+#EXTINF:-1 tvg-name="D Max" group-title="Belgesel" tvg-logo="https://tv.canli.mobi/kanallar/d-max.png",D Max
+http://mobile.watchedtr.workers.dev/?ID=dmax.m3u8
+#EXTINF:-1 tvg-name="HT Spor" group-title="Spor" tvg-logo="https://tv.canli.mobi/kanallar/ht-spor-canli.png",HT Spor
+http://mobile.watchedtr.workers.dev/?ID=htspor.m3u8
+#EXTINF:-1 tvg-name="TRT Spor" group-title="Spor" tvg-logo="https://tv.canli.mobi/kanallar/trt-3-spor.png",TRT Spor
+http://mobile.watchedtr.workers.dev/?ID=trtspor720.m3u8
+#EXTINF:-1 tvg-name="A Spor" group-title="Spor" tvg-logo="https://tv.canli.mobi/kanallar/a-spor-1.png",A Spor
+http://mobile.watchedtr.workers.dev/?ID=aspor720.m3u8
+#EXTINF:-1 tvg-name="FB Tv" group-title="Spor" tvg-logo="https://tv.canli.mobi/kanallar/fb-tv.png",FB Tv
+http://mobile.watchedtr.workers.dev/?ID=fbtv.m3u8
+#EXTINF:-1 tvg-name="Şaban Tv" group-title="Sinema" tvg-logo="https://tv.canli.mobi/kanallar/saban-tv.png",Şaban Tv
+http://mobile.watchedtr.workers.dev/?ID=sabantv.m3u8
+#EXTINF:-1 tvg-name="CBC Sport" group-title="Azerbeycan" tvg-logo="https://tv.canli.mobi/kanallar/cbc-sport-az.png",CBC Sport
+http://mobile.watchedtr.workers.dev/?ID=cbcsport.m3u8
+#EXTINF:-1 tvg-name="İdman Tv" group-title="Azerbeycan" tvg-logo="https://tv.canli.mobi/kanallar/idman-tv.png",İdman Tv
+http://mobile.watchedtr.workers.dev/?ID=idmantv.m3u8
+#EXTINF:-1 tvg-name="Az Tv" group-title="Azerbeycan" tvg-logo="https://tv.canli.mobi/kanallar/az-tv.png",Az Tv
+http://mobile.watchedtr.workers.dev/?ID=aztv.m3u8
+#EXTINF:-1 tvg-name="ATV Az" group-title="Azerbeycan" tvg-logo="https://tv.canli.mobi/kanallar/atv-azad-tv.png",ATV Az
+http://mobile.watchedtr.workers.dev/?ID=atvaz.m3u8
+#EXTINF:-1 tvg-name="Xezer Tv" group-title="Azerbeycan" tvg-logo="https://tv.canli.mobi/kanallar/xezer-tv.png",Xezer Tv
+http://mobile.watchedtr.workers.dev/?ID=xezertv.m3u8
+#EXTINF:-1 tvg-name="İctimai Tv" group-title="Azerbeycan" tvg-logo="https://tv.canli.mobi/kanallar/ictimai-az-tv.png",İctimai Tv
+http://mobile.watchedtr.workers.dev/?ID=ictimaitv.m3u8
+#EXTINF:-1 tvg-name="Space Tv" group-title="Azerbeycan" tvg-logo="https://tv.canli.mobi/kanallar/space-az-tv.png",Space Tv
+http://mobile.watchedtr.workers.dev/?ID=spacetv.m3u8
