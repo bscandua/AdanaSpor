@@ -1,0 +1,151 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="1" tvg-name="beIN SPORTS HD1" tvg-logo="https://digiturkairtv.com/images/channels/beINSPORTSHD1.png" group-title="Sports",beIN SPORTS HD1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=1
+#EXTINF:-1 tvg-id="2" tvg-name="beIN SPORTS HD2" tvg-logo="https://digiturkairtv.com/images/channels/beINSPORTSHD2.png" group-title="Sports",beIN SPORTS HD2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=2
+#EXTINF:-1 tvg-id="3" tvg-name="beIN SPORTS HD3" tvg-logo="https://digiturkairtv.com/images/channels/beinsports3.png" group-title="Sports",beIN SPORTS HD3
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=3
+#EXTINF:-1 tvg-id="4" tvg-name="beIN SPORTS HD4" tvg-logo="https://digiturkairtv.com/images/channels/beinsports4.png" group-title="Sports",beIN SPORTS HD4
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=4
+#EXTINF:-1 tvg-id="5" tvg-name="beIN SPORTS HD5" tvg-logo="https://digiturkairtv.com/images/channels/beinsports5.png" group-title="Sports",beIN SPORTS HD5
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=5
+#EXTINF:-1 tvg-id="6" tvg-name="beIN SPORTS HD1 MAX" tvg-logo="https://digiturkairtv.com/images/channels/beINSPORTSMAX1.png" group-title="Sports",beIN SPORTS HD1 MAX
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=6
+#EXTINF:-1 tvg-id="7" tvg-name="beIN SPORTS HD2 MAX" tvg-logo="https://digiturkairtv.com/images/channels/beINSPORTSMAX2.png" group-title="Sports",beIN SPORTS HD2 MAX
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=7
+#EXTINF:-1 tvg-id="8" tvg-name="S SPORT" tvg-logo="https://yt3.ggpht.com/gvJvmHjz_AD2oWOrKpMHrc6PkrPaf9ZJn714gU1hOYxOh7XWqLbSjwniRy9wXxs0R6vyIFsCivA" group-title="Sports",S SPORT
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=8
+#EXTINF:-1 tvg-id="9" tvg-name="S SPORT 2" tvg-logo="https://yt3.ggpht.com/gvJvmHjz_AD2oWOrKpMHrc6PkrPaf9ZJn714gU1hOYxOh7XWqLbSjwniRy9wXxs0R6vyIFsCivA" group-title="Sports",S SPORT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=9
+#EXTINF:-1 tvg-id="10" tvg-name="TivibuSPOR" tvg-logo="https://yt3.ggpht.com/VfKm_ajwsvkrsG4O6-5m1-LBAo8mgiAz4htzprv1zcF5liZ1Zgz5ANNbU_PYI8CE173sFIOqtQ" group-title="Sports",TivibuSPOR
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=10
+#EXTINF:-1 tvg-id="11" tvg-name="TivibuSPOR 1" tvg-logo="https://yt3.ggpht.com/VfKm_ajwsvkrsG4O6-5m1-LBAo8mgiAz4htzprv1zcF5liZ1Zgz5ANNbU_PYI8CE173sFIOqtQ" group-title="Sports",TivibuSPOR 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=11
+#EXTINF:-1 tvg-id="12" tvg-name="TivibuSPOR 2" tvg-logo="https://yt3.ggpht.com/VfKm_ajwsvkrsG4O6-5m1-LBAo8mgiAz4htzprv1zcF5liZ1Zgz5ANNbU_PYI8CE173sFIOqtQ" group-title="Sports",TivibuSPOR 2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=12
+#EXTINF:-1 tvg-id="13" tvg-name="TivibuSPOR 3" tvg-logo="https://yt3.ggpht.com/VfKm_ajwsvkrsG4O6-5m1-LBAo8mgiAz4htzprv1zcF5liZ1Zgz5ANNbU_PYI8CE173sFIOqtQ" group-title="Sports",TivibuSPOR 3
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=13
+#EXTINF:-1 tvg-id="14" tvg-name="TivibuSPOR 4" tvg-logo="https://yt3.ggpht.com/VfKm_ajwsvkrsG4O6-5m1-LBAo8mgiAz4htzprv1zcF5liZ1Zgz5ANNbU_PYI8CE173sFIOqtQ" group-title="Sports",TivibuSPOR 4
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=14
+#EXTINF:-1 tvg-id="15" tvg-name="spor SMART" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/SPORSMART.png" group-title="Sports",spor SMART
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=15
+#EXTINF:-1 tvg-id="16" tvg-name="spor SMART 2" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/SPORSMART2.png" group-title="Sports",spor SMART 2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=16
+#EXTINF:-1 tvg-id="17" tvg-name="IDMAN TV" tvg-logo="https://yt3.ggpht.com/T10TP4qbY584Rx30XlDn_7EPIvo4OsI6wtdlh2UCtQWithOqWNqxiSnhPY3EwX1oM4kevKcTEbI" group-title="Sports",IDMAN TV
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=17
+#EXTINF:-1 tvg-id="18" tvg-name="CBC SPORT" tvg-logo="https://yt3.googleusercontent.com/OqnOCP8kHegiwb2gHNGsX6okeuYOujMQRoYxIEeWEwni66oDG67FJ6rgboEtmF9f79iQvihG" group-title="Sports",CBC SPORT
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=18
+#EXTINF:-1 tvg-id="19" tvg-name="FBTV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kG04jzq7wxoRvUmeqFO1zzt6CDop8OltgqJ9E9PXj1PuU" group-title="Sports",FBTV
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=19
+#EXTINF:-1 tvg-id="20" tvg-name="GS TV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lBR3MUCWVEF0aBWLfpvDvCnPHSWqTBCyZNEtiXyLSZ2jA" group-title="Sports",GS TV
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=20
+#EXTINF:-1 tvg-id="21" tvg-name="sportstv" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lKnrGQgvaKuU6UINXvHHq5Fy-Qo8SvCbzXpN6h3rkXug" group-title="Sports",sportstv
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=21
+#EXTINF:-1 tvg-id="22" tvg-name="TRT Spor" tvg-logo="https://yt3.googleusercontent.com/FCzDc31AsTFzobw8Z4QBCc8AGtKgFP4mq28RgbcLJGdVNlE0RoremvEr1XntYHFc6G0dAwU-" group-title="Sports",TRT Spor
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=22
+#EXTINF:-1 tvg-id="23" tvg-name="TRT SPOR Yıldız" tvg-logo="https://yt3.googleusercontent.com/-8Ri3w9lxEPds96rwxSbKvO6hLWNI1_dqIO0T75xAQ9KomwH68sIXycW5hYUEljYbenIhnW1SA" group-title="Sports",TRT SPOR Yıldız
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=23
+#EXTINF:-1 tvg-id="24" tvg-name="TRT 1" tvg-logo="https://yt3.ggpht.com/Ar9s9sZNclvmZN1l7GfIdnAQjh_ZkVhGMx6Dy5PHbq2keR9ijkPMFkk9VxZnIEnTf0MrXfSU4g" group-title="Sports",TRT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=24
+#EXTINF:-1 tvg-id="25" tvg-name="aSPOR" tvg-logo="https://yt3.ggpht.com/43xh3uEvLl7kAKca-zFauATzT3spixqjb9v-cYBVxBLzbcbVj42iV3Msbpd5zXwN_w7jXdnzFq8" group-title="Sports",aSPOR
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=25
+#EXTINF:-1 tvg-id="26" tvg-name="a2" tvg-logo="https://yt3.googleusercontent.com/RZG-XV8AGd-_HWnGIVJtSNurIjUJxtZrb06jwRrrWt1BTTRChGOdz75ATZqaPlS0zQitJdI8Rg" group-title="Sports",a2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=26
+#EXTINF:-1 tvg-id="27" tvg-name="TJK TV" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nHSKFStnIjdMil38RGvlbpMPATSHd7TjRgKRH88iEV5Y8" group-title="Sports",TJK TV
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=27
+#EXTINF:-1 tvg-id="28" tvg-name="HT SPOR" tvg-logo="https://yt3.googleusercontent.com/B3IWp1Ke7InBdWs0z8dkXpRlg4J6lQ0ETi8hbMQ64w3uh9RfHTOtU6K7_uLYRbIoA6NteY9a" group-title="Sports",HT SPOR
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=28
+#EXTINF:-1 tvg-id="29" tvg-name="ATV" tvg-logo="https://yt3.ggpht.com/rGaatci_rjFWnwKiycOnIolZYkXz8SeTNVMz4G_45i_flLh_toDIBKT6ctxlDH8b7vqW4Cc_-XY" group-title="Sports",ATV
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=29
+#EXTINF:-1 tvg-id="30" tvg-name="Tv8" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mnwqLdHqFXbkm6QwloGNJ1EX5N3Z8klIpdSF59MRbbLxU" group-title="Sports",Tv8
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=30
+#EXTINF:-1 tvg-id="31" tvg-name="Tv8.5" tvg-logo="https://yt3.ggpht.com/mkjHjP6e2h9JykcMntzaTsCXCdNthlLu_EiDKE5_AifSpyLD1qkhCaJaY8g-eYbd_pwApWNfOQ" group-title="Sports",Tv8.5
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=31
+#EXTINF:-1 tvg-id="32" tvg-name="NBA" tvg-logo="https://yt3.ggpht.com/qtn_u6ISz-HvZphchyOE6qFFfA_iu9-8dC8yABZ2E4uAbYbtZci0rki5tQNLdCrfijZkOClRRw" group-title="Sports",NBA
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=32
+#EXTINF:-1 tvg-id="33" tvg-name="EUROSPORT 1" tvg-logo="https://yt3.ggpht.com/CTYNXpw6_5CzpZbDDVMUIUsn3KwlbPGBW2w2x0Glgftvwj2YpHnCN5Wt2aDbv76eBjn-NqIKqg" group-title="Sports",EUROSPORT 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=33
+#EXTINF:-1 tvg-id="34" tvg-name="EUROSPORT 2" tvg-logo="https://yt3.ggpht.com/CTYNXpw6_5CzpZbDDVMUIUsn3KwlbPGBW2w2x0Glgftvwj2YpHnCN5Wt2aDbv76eBjn-NqIKqg" group-title="Sports",EUROSPORT 2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=34
+#EXTINF:-1 tvg-id="35" tvg-name="tabii SPOR 1" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=35
+#EXTINF:-1 tvg-id="36" tvg-name="tabii SPOR 2" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=36
+#EXTINF:-1 tvg-id="37" tvg-name="tabii SPOR 3" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 3
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=37
+#EXTINF:-1 tvg-id="38" tvg-name="tabii SPOR 4" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 4
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=38
+#EXTINF:-1 tvg-id="39" tvg-name="tabii SPOR 5" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 5
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=39
+#EXTINF:-1 tvg-id="40" tvg-name="tabii SPOR 6" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 6
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=40
+#EXTINF:-1 tvg-id="41" tvg-name="tabii SPOR 7" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 7
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=41
+#EXTINF:-1 tvg-id="42" tvg-name="tabii SPOR 8" tvg-logo="https://yt3.ggpht.com/fnTAQELerKbTGtUKO0Iu0irkcVP1z0z-kKG-BdZetLZPK_G9yf8z8PPhIPDBfhmWUQe5Q59BqA" group-title="Sports",tabii SPOR 8
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=42
+#EXTINF:-1 tvg-id="43" tvg-name="EXXEN SPOR 1" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 1
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=43
+#EXTINF:-1 tvg-id="44" tvg-name="EXXEN SPOR 2" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 2
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=44
+#EXTINF:-1 tvg-id="45" tvg-name="EXXEN SPOR 3" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 3
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=45
+#EXTINF:-1 tvg-id="46" tvg-name="EXXEN SPOR 4" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 4
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=46
+#EXTINF:-1 tvg-id="47" tvg-name="EXXEN SPOR 5" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 5
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=47
+#EXTINF:-1 tvg-id="48" tvg-name="EXXEN SPOR 6" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 6
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=48
+#EXTINF:-1 tvg-id="49" tvg-name="EXXEN SPOR 7" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 7
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=49
+#EXTINF:-1 tvg-id="50" tvg-name="EXXEN SPOR 8" tvg-logo="https://yt3.googleusercontent.com/UJrEza5owqpIQSdFredj9UqwNvPTEs1rLhfaf8lOxrojMcmM0QVrGm1dAl6bLv1We-3uC7Nq_g" group-title="Sports",EXXEN SPOR 8
+#EXTVLCOPT:http-user-agent=okhttp/4.12.0
+http://live.net-spor-e6a.workers.dev/?ID=50
